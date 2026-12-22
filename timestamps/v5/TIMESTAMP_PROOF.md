@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-22 10:03:01 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `d9b05d101983783ecf0dd911b0852bd85fe751bf81792488e6ac19194ef4e691`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-22 10:02:55 UTC** (signed by DigiCert, serial `0xEDBF3EB0933B89302D5ADD7E5138FFAA`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-22 10:02 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981159 at 2026-12-22 10:29:32 UTC** (block hash `0000000000000000000212aa400a8cebd1e230073e0f33c6bbf01a2356431c46`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -51,8 +51,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `d9b05d101983783ecf0dd911b0852bd85fe751bf81792488e6ac19194ef4e691`) at **`2026-12-22 10:02:55 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `critical_besov_steering_3d_navier_stokes_v5.pdf.tsr` certifies `critical_besov_steering_3d_navier_stokes_v5.pdf` (SHA-256 `c747f394bd3729406a1efd53dc3c7911d61b8d2ec81002d0cec502a8a4914cdd`) at **`2026-12-22 10:02:55 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d9b05d101983783ecf0dd911b0852bd85fe751bf81792488e6ac19194ef4e691`) — **Pending Bitcoin confirmation — submitted 2026-12-22 10:02 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `critical_besov_steering_3d_navier_stokes_v5.pdf.ots` certifies `critical_besov_steering_3d_navier_stokes_v5.pdf` (SHA-256 `c747f394bd3729406a1efd53dc3c7911d61b8d2ec81002d0cec502a8a4914cdd`) — **Pending Bitcoin confirmation — submitted 2026-12-22 10:02 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d9b05d101983783ecf0dd911b0852bd85fe751bf81792488e6ac19194ef4e691`) — **Confirmed in Bitcoin block #981159 at `2026-12-22 10:29:32 UTC`** (block `0000000000000000000212aa400a8cebd1e230073e0f33c6bbf01a2356431c46`).
+- **OpenTimestamps (`.ots`):** `critical_besov_steering_3d_navier_stokes_v5.pdf.ots` certifies `critical_besov_steering_3d_navier_stokes_v5.pdf` (SHA-256 `c747f394bd3729406a1efd53dc3c7911d61b8d2ec81002d0cec502a8a4914cdd`) — **Confirmed in Bitcoin block #981159 at `2026-12-22 10:29:32 UTC`** (block `0000000000000000000212aa400a8cebd1e230073e0f33c6bbf01a2356431c46`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25520891
