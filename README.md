@@ -1,31 +1,28 @@
-# Tiny Critical Besov Changes Steer 3D Navier–Stokes Flows Anywhere and Trigger Prescribed Self-Similar Blow-Up
+# Tiny Critical Besov Changes Steer 3D Navier–Stokes Flows Almost Anywhere, Almost Instantly
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v3` (December 20, 2026 — Zenodo draft reserved 2026-12-21, 03:16 UTC; adds live Palomar registration citation for Theorem 1.2 only; mathematics and Lean 4 formalization unchanged from `v2`; first version December 20, 2026)  
-**Preprint:** [Zenodo (`v3`): 10.5281/zenodo.25470090](https://doi.org/10.5281/zenodo.25470090) · [Latest version (Zenodo): 10.5281/zenodo.25456571](https://doi.org/10.5281/zenodo.25456571)  
-**GitHub release tag:** [`v3`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v3) · **Cryptographic timestamp proofs:** [`timestamps/` on `main`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps)
+**Version:** `v4` (2026-12-22, 07:20 UTC). New title, exposition, figures, table and discussion. The mathematics and the Lean 4 files are unchanged from v3.  
+**Preprint:** [Zenodo (`v4`)](https://doi.org/10.5281/zenodo.25516337) · [latest version (Zenodo)](https://doi.org/10.5281/zenodo.25456571) · [Hexagon 2612.05115](https://hexagonmath.org/2612.05115) · [MathPreprints FLEIF.VKPHN](https://mathpreprints.org/FLEIF.VKPHN)  
+**GitHub release tag:** [`v4`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v4) · **Timestamp proofs:** [`timestamps/` on `main`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps)
 
-[Read the `v3` paper](paper/critical_besov_steering_3d_navier_stokes_v3.pdf) · [`v3` LaTeX source](paper/critical_besov_steering_3d_navier_stokes_v3.tex)
+[Read the `v4` paper](paper/critical_besov_steering_3d_navier_stokes_v4.pdf) · [`v4` LaTeX source](paper/critical_besov_steering_3d_navier_stokes_v4.tex)
 
-## Summary
+## Abstract
 
-For the unforced three-dimensional periodic Navier–Stokes equations, arbitrarily small smooth perturbations of the initial velocity in the critical Besov space `Ḃ⁻¹_{∞,q}` (`2 < q ≤ ∞`) can steer a smooth flow arbitrarily close in `H¹` to any smooth divergence-free target of the same mean in arbitrarily short time, uniformly and continuously over compact families while preserving any finite set of initial Fourier coefficients. In particular, smooth initial data yielding global smooth solutions are unconditionally dense in these norms. Assuming the stated nonzero backward discretely self-similar profile of Alpöge and Buckmaster, smooth initial data with any prescribed sufficiently short smooth lifespan are also dense. The threshold `q = 2` is sharp by small-data regularity (more generally, the dividing condition for symmetric dyadic sequence norms is control of the square sum). These results are verified in Lean.
+We study the unforced three-dimensional periodic Navier–Stokes equations with smooth initial velocity. For 2 < q ≤ ∞ we prove that arbitrarily small smooth changes of the initial velocity in the norm of the critical Besov space `Ḃ⁻¹_{∞,q}` can steer the flow arbitrarily close in `H¹` to any smooth divergence-free target of the same mean, in arbitrarily short time. Over compact families of targets we can choose the initial data continuously, with a uniform approximation at a common time, and we can keep any finite set of initial Fourier coefficients fixed. It follows that data with global smooth solutions are dense among smooth data in these norms. If the nonzero backward discretely self-similar profile of Alpöge and Buckmaster exists, then data with any prescribed sufficiently short smooth lifespan are dense as well. This second density fails for 1 ≤ q ≤ 2, since all small smooth data then have global smooth solutions by Koch and Tataru.
 
-## Lean 4 Verification & Palomar Registration
+## Lean 4 Verification
 
-- **Full Lean 4 formalization (`v3`, identical to `v2`, 14 compared statements):** [`lean/`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v3/lean) — These results are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) given the stated hypotheses, checked with `lake comparator` using `nanoda 0.4.32`: **6 of 14** checked statements are proved unconditionally (Theorem 1.2 with both alternatives, its symmetric-norm and nonzero-mean extension, Lemma 2.1, the Section 3.1 smooth–mild equivalence, the `ℓ^q` criterion, and the dyadic partition witness), and **8** (the global and regularity results in Theorem 1.1, Lemma 4.1, and the prescribed-lifespan results in Theorem 1.1) are proved from explicit analytic hypotheses (Koch–Tataru and Jaswal estimates, dyadic heat bounds, the nonzero Section 4 profile and Alpöge–Buckmaster analytic results, Brouwer's fixed-point theorem, smooth-family Fourier continuity, and a uniform dyadic multiplier bound for finite-`q` extensions) passed as theorem inputs rather than custom Lean axioms; the numerical profile certificate was not checked.
-- **Palomar registration (`v2.01`, Theorem 1.2 only):** [PALOMAR-2026-12-21-000014 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000014&version=1) on [`v2.01/lean`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v2.01/lean) — registers **1 selected statement**: Theorem 1.2 only (`CriticalBesovNS.Registry.thm_1_2_uniform_steering`, both steering alternatives for continuous target families and data, each with its own common time), excluding prescribed-lifespan, blow-up, profile, density, and extension claims.
-
-See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem cross-references.
+Lean 4 source: https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v4/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry PALOMAR-2026-12-21-000014 v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000014&version=1 registers 1 selected statement, Theorem 1.2 only (both steering alternatives for continuous target families and data, each with its own common time), excluding prescribed-lifespan, blow-up, profile, density, and extension claims, on tag https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v2.01/lean ). 6 of 14 checked statements are proved unconditionally (Theorem 1.2 with both alternatives, its symmetric-norm and nonzero-mean extension, Lemma 2.1, the Section 3.1 smooth–mild equivalence, the l^q criterion of Section 1.1, and the dyadic partition witness), and 8 (four statements for Theorem 1.1(a) and (c) with their extensions, Lemma 4.1, and three statements for Theorem 1.1(b) with its extensions) are proved from explicit analytic hypotheses (Koch–Tataru and Jaswal estimates and dyadic heat bounds for Theorem 1.1(a) and (c), the nonzero Section 4 profile (whose numerical certificate is not checked) and Alpöge–Buckmaster analytic results for Lemma 4.1 and Theorem 1.1(b), Brouwer's fixed-point theorem and smooth-family Fourier continuity for Theorem 1.1(b), and a uniform dyadic multiplier bound for the finite-q extensions) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms).
 
 ## Contents
 
-- `paper/critical_besov_steering_3d_navier_stokes_v3.pdf` — Preprint PDF (`v3`, 9 pages; MD5 `890eca80b9a94dc02f6ee8d579a0c514`)
-- `paper/critical_besov_steering_3d_navier_stokes_v3.tex` — Complete standalone LaTeX source (`v3`; MD5 `b1577e030cfdee38b815d4dce0c45d26`)
-- `lean/` — Lean 4 (`v4.35.0`) formalization (`14` compared statements: `6` unconditional + `8` from explicit theorem inputs)
-- `comparator/` — Sandboxed `lake comparator` challenge (`Challenge.lean`), configuration (`comparator.json`), and guide (`nanoda 0.4.32`)
-- `CITATION.cff` — Citation metadata
-- `SHA256SUMS` — SHA-256 checksums for the `v3` release files (excluding `timestamps/`)
+- `paper/critical_besov_steering_3d_navier_stokes_v4.pdf` — the paper, version `v4` (13 pages; MD5 `d796c23e98e7d30f336f5851f198e1a1`)
+- `paper/critical_besov_steering_3d_navier_stokes_v4.tex` — LaTeX source (MD5 `745399f567abac824d17c1e4ffaef0f2`), with the figures `paper/fig1_norm_plane.pdf` and `paper/fig2_wave_schedule.pdf`
+- `lean/` — Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization, unchanged from `v3`; see [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv)
+- `comparator/` — `lake comparator` challenge, unchanged from `v3`; see [`comparator/README.md`](comparator/README.md)
+- `CITATION.cff` — citation metadata
+- `SHA256SUMS` — checksums of the `v4` release files
 
 ## How to Verify
 
@@ -36,20 +33,18 @@ sha256sum -c lean/FROZEN_STATEMENTS_SHA256SUMS
 (cd lean && bash scripts/check.sh)
 ```
 
-For the sandboxed comparator check, see [`comparator/README.md`](comparator/README.md).
-
 ## License
 
 - Manuscript (`paper/`): Copyright (C) Dave Goel 2026–present. All rights reserved.
-- Lean 4 formalization companion, comparator configuration, and repository documentation (`lean/`, `comparator/`, and root documentation): Copyright (C) Dave Goel 2026–present. Licensed under the Apache License, Version 2.0; see [`LICENSE`](LICENSE), [`LICENSE-APACHE`](LICENSE-APACHE), and [`NOTICE`](NOTICE).
+- Lean 4 formalization, comparator configuration and repository documentation: Copyright (C) Dave Goel 2026–present. Licensed under the Apache License, Version 2.0; see [`LICENSE`](LICENSE), [`LICENSE-APACHE`](LICENSE-APACHE), and [`NOTICE`](NOTICE).
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v2`** — [`timestamps/v2/TIMESTAMP_PROOF.md`](timestamps/v2/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v2/SHA256SUMS.txt`](timestamps/v2/SHA256SUMS.txt) (34 files: PDF, source archive, lean/, comparator/) | RFC 3161 (DigiCert): `2026-12-20 18:59:21 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980971** (`2026-12-20 19:20:01 UTC`)
-- **`v3`** — [`timestamps/v3/TIMESTAMP_PROOF.md`](timestamps/v3/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v3/SHA256SUMS.txt`](timestamps/v3/SHA256SUMS.txt) (34 files: PDF, source archive, lean/, comparator/) | RFC 3161 (DigiCert): `2026-12-21 03:38:02 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981015** (`2026-12-21 04:03:35 UTC`)
+- **`v2`** — [`timestamps/v2/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps/v2/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v2/SHA256SUMS.txt`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps/v2/SHA256SUMS.txt) (34 files: PDF, source archive, lean/, comparator/) | RFC 3161 (DigiCert): `2026-12-20 18:59:21 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980971** (`2026-12-20 19:20:01 UTC`)
+- **`v3`** — [`timestamps/v3/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps/v3/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v3/SHA256SUMS.txt`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps/v3/SHA256SUMS.txt) (34 files: PDF, source archive, lean/, comparator/) | RFC 3161 (DigiCert): `2026-12-21 03:38:02 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981015** (`2026-12-21 04:03:35 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
