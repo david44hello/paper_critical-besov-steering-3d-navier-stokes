@@ -1,11 +1,11 @@
 # Tiny Critical Besov Changes Steer 3D Navier–Stokes Flows Almost Anywhere, Almost Instantly
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v4` (2026-12-22, 07:20 UTC). New title, exposition, figures, table and discussion. The mathematics and the Lean 4 files are unchanged from v3.  
-**Preprint:** [Zenodo (`v4`)](https://doi.org/10.5281/zenodo.25516337) · [latest version (Zenodo)](https://doi.org/10.5281/zenodo.25456571) · [Hexagon 2612.05115](https://hexagonmath.org/2612.05115) · [MathPreprints FLEIF.VKPHN](https://mathpreprints.org/FLEIF.VKPHN)  
-**GitHub release tag:** [`v4`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v4) · **Timestamp proofs:** [`timestamps/` on `main`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps)
+**Version:** `v5` (2026-12-22, 10:00 UTC). The introduction is revised. The mathematics and the Lean 4 files are unchanged from v4.  
+**Preprint:** [Zenodo (`v5`)](https://doi.org/10.5281/zenodo.25520891) · [latest version (Zenodo)](https://doi.org/10.5281/zenodo.25456571) · [Hexagon 2612.05115](https://hexagonmath.org/2612.05115) · [MathPreprints FLEIF.VKPHN](https://mathpreprints.org/FLEIF.VKPHN)  
+**GitHub release tag:** [`v5`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v5) · **Timestamp proofs:** [`timestamps/` on `main`](https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/main/timestamps)
 
-[Read the `v4` paper](paper/critical_besov_steering_3d_navier_stokes_v4.pdf) · [`v4` LaTeX source](paper/critical_besov_steering_3d_navier_stokes_v4.tex)
+[Read the `v5` paper](paper/critical_besov_steering_3d_navier_stokes_v5.pdf) · [`v5` LaTeX source](paper/critical_besov_steering_3d_navier_stokes_v5.tex)
 
 ## Abstract
 
@@ -13,16 +13,16 @@ We study the unforced three-dimensional periodic Navier–Stokes equations with 
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v4/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry PALOMAR-2026-12-21-000014 v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000014&version=1 registers 1 selected statement, Theorem 1.2 only (both steering alternatives for continuous target families and data, each with its own common time), excluding prescribed-lifespan, blow-up, profile, density, and extension claims, on tag https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v2.01/lean ). 6 of 14 checked statements are proved unconditionally (Theorem 1.2 with both alternatives, its symmetric-norm and nonzero-mean extension, Lemma 2.1, the Section 3.1 smooth–mild equivalence, the l^q criterion of Section 1.1, and the dyadic partition witness), and 8 (four statements for Theorem 1.1(a) and (c) with their extensions, Lemma 4.1, and three statements for Theorem 1.1(b) with its extensions) are proved from explicit analytic hypotheses (Koch–Tataru and Jaswal estimates and dyadic heat bounds for Theorem 1.1(a) and (c), the nonzero Section 4 profile (whose numerical certificate is not checked) and Alpöge–Buckmaster analytic results for Lemma 4.1 and Theorem 1.1(b), Brouwer's fixed-point theorem and smooth-family Fourier continuity for Theorem 1.1(b), and a uniform dyadic multiplier bound for the finite-q extensions) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms).
+Lean 4 source: https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v5/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry PALOMAR-2026-12-21-000014 v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000014&version=1 registers 1 selected statement, Theorem 1.2 only (both steering alternatives for continuous target families and data, each with its own common time), excluding prescribed-lifespan, blow-up, profile, density, and extension claims, on tag https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes/tree/v2.01/lean ). 6 of 14 checked statements are proved unconditionally (Theorem 1.2 with both alternatives, its symmetric-norm and nonzero-mean extension, Lemma 2.1, the Section 3.1 smooth–mild equivalence, the l^q criterion of Section 1.1, and the dyadic partition witness), and 8 (four statements for Theorem 1.1(a) and (c) with their extensions, Lemma 4.1, and three statements for Theorem 1.1(b) with its extensions) are proved from explicit analytic hypotheses (Koch–Tataru and Jaswal estimates and dyadic heat bounds for Theorem 1.1(a) and (c), the nonzero Section 4 profile (whose numerical certificate is not checked) and Alpöge–Buckmaster analytic results for Lemma 4.1 and Theorem 1.1(b), Brouwer's fixed-point theorem and smooth-family Fourier continuity for Theorem 1.1(b), and a uniform dyadic multiplier bound for the finite-q extensions) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms).
 
 ## Contents
 
-- `paper/critical_besov_steering_3d_navier_stokes_v4.pdf` — the paper, version `v4` (13 pages; MD5 `d796c23e98e7d30f336f5851f198e1a1`)
-- `paper/critical_besov_steering_3d_navier_stokes_v4.tex` — LaTeX source (MD5 `745399f567abac824d17c1e4ffaef0f2`), with the figures `paper/fig1_norm_plane.pdf` and `paper/fig2_wave_schedule.pdf`
-- `lean/` — Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization, unchanged from `v3`; see [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv)
-- `comparator/` — `lake comparator` challenge, unchanged from `v3`; see [`comparator/README.md`](comparator/README.md)
+- `paper/critical_besov_steering_3d_navier_stokes_v5.pdf` — the paper, version `v5` (13 pages; MD5 `5e920ec3146fc637ab1e78e0bc849859`)
+- `paper/critical_besov_steering_3d_navier_stokes_v5.tex` — LaTeX source (MD5 `1f33b95bfd6f96b3c43a90cb06d306dc`), with the figures `paper/fig1_norm_plane.pdf` and `paper/fig2_wave_schedule.pdf`
+- `lean/` — Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization, unchanged from `v4`; see [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv)
+- `comparator/` — `lake comparator` challenge, unchanged from `v4`; see [`comparator/README.md`](comparator/README.md)
 - `CITATION.cff` — citation metadata
-- `SHA256SUMS` — checksums of the `v4` release files
+- `SHA256SUMS` — checksums of the `v5` release files
 
 ## How to Verify
 
