@@ -1,3 +1,18 @@
+<!-- LIVE-LINKS-START -->
+**Checked by three separate proof checkers: Lean 4, nanoda and con-ron. Statements compared with Comparator. Registered on Palomar: [PALOMAR-2026-12-21-000014](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000014&version=1).**
+
+All main theorems of the paper are proved, given cited theorems from the literature and a short step of this paper's own proof (both listed below; zero custom Lean axioms).
+
+| Check | What it tells the reader | Result |
+|---|---|---|
+| Lean 4 | every step of the proofs is correct | passed |
+| nanoda and con-ron | two other proof checkers, written independently, agree with Lean | passed |
+| Comparator | the theorems that are proved are exactly the ones we state | passed |
+| Palomar | a public registry of Lean proofs, which ran these checks again for the theorems in its entry | registered December 21, 2026 |
+
+Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_critical-besov-steering-3d-navier-stokes/
+<!-- LIVE-LINKS-END -->
+
 # Lean 4 Formalization: Critical Besov Steering and Prescribed Blow-Up for 3D Periodic Navier–Stokes
 
 The paper's link is on the [front page of this repository](../README.md).
